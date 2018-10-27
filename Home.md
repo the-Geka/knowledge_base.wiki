@@ -1,3 +1,4 @@
 Welcome to the knowledge_base wiki!
 
-[SOAP](SOAP)
+[JAX-WS представляет SOAP](SOAP)
+[JAX-RS представляет REST](REST)
